@@ -12,6 +12,8 @@
 
 > "You can live with dignity, you can't die with it." — Dr. House
 
+> "When you look long into an abyss, the abyss also looks into you." — Nietzsche
+
 <br></br>
 
 - 🎧 **some-favorite-music/**
